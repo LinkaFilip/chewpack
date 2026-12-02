@@ -40,9 +40,9 @@ export default function Home () {
           <div className='flex flex-1 items-center py-10'>
             <div className='w-full max-w-3xl'>
               <h1 className='text-5xl font-semibold leading-[0.98] tracking-tight text-[#101418] sm:text-6xl lg:text-7xl'>
-                From first curve
+                Make fonts
                 <br />
-                to finished font.
+                worth chewing on.
               </h1>
               <p className='mt-6 max-w-xl text-lg leading-8 text-[#53616e]'>
                 ChewPack is a free font editor for Windows. Draw glyphs point by

@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { downloadUrl } from './site'
+import { latestDownloadUrl } from './site'
 
 export function SiteHeader ({ showDownload = false }: { showDownload?: boolean }) {
   return (
@@ -28,7 +28,7 @@ export function SiteHeader ({ showDownload = false }: { showDownload?: boolean }
         </Link>
         {showDownload && (
           <a
-            href={downloadUrl}
+            href={latestDownloadUrl}
             download
             className='rounded-md bg-[#101418] px-3 py-2.5 font-semibold sm:px-4 text-white transition hover:bg-[#26313a]'
           >

@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import Link from 'next/link'
 import { SeoSchema } from './SeoSchema'
 import { SiteHeader } from './SiteHeader'
@@ -38,20 +37,9 @@ export default function Home () {
         <section className='mx-auto flex min-h-screen w-full max-w-7xl flex-col px-4 py-5 sm:px-6 lg:px-8'>
           <SiteHeader />
 
-          <div className='flex flex-1 flex-col gap-12 py-10 lg:gap-16 lg:py-14'>
+          <div className='flex flex-1 items-center py-10'>
             <div className='w-full max-w-3xl'>
-              <a
-                href={latestDownloadUrl}
-                download
-                className='inline-flex items-center gap-2 rounded-full border border-[#d8dde3] bg-white py-1 pl-1 pr-3 text-xs font-medium text-[#53616e] transition hover:border-[#101418]'
-              >
-                <span className='rounded-full bg-emerald-500 px-2 py-0.5 font-bold uppercase tracking-wide text-white'>
-                  New
-                </span>
-                Version {latestDownloadVersion} is out
-              </a>
-
-              <h1 className='mt-6 text-5xl font-semibold leading-[0.98] tracking-tight text-[#101418] sm:text-6xl lg:text-7xl'>
+              <h1 className='text-5xl font-semibold leading-[0.98] tracking-tight text-[#101418] sm:text-6xl lg:text-7xl'>
                 From first curve
                 <br />
                 to finished font.
@@ -101,18 +89,6 @@ export default function Home () {
                 </Link>
               </p>
             </div>
-
-            <figure className='overflow-hidden rounded-xl border border-[#d8dde3] bg-white shadow-[0_1px_2px_rgba(16,20,24,0.04),0_24px_48px_-24px_rgba(16,20,24,0.25)]'>
-              <Image
-                src='/chew-pack-interface.jpg'
-                alt='ChewPack editing a Czech italic font: the glyph grid, proofing panel and inspector'
-                width={2880}
-                height={1700}
-                priority
-                sizes='(min-width: 1280px) 1216px, 100vw'
-                className='block h-auto w-full'
-              />
-            </figure>
           </div>
         </section>
 

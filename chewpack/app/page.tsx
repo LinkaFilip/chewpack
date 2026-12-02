@@ -1,6 +1,11 @@
 import { SeoSchema } from './SeoSchema'
 import { SiteHeader } from './SiteHeader'
-import { downloadUrl } from './site'
+import {
+  downloadUrl,
+  downloadVersion,
+  latestDownloadUrl,
+  latestDownloadVersion
+} from './site'
 
 /*
 const features = [
@@ -43,7 +48,7 @@ export default function Home () {
               </p>
               <div className='mt-8 flex flex-col gap-3 sm:flex-row'>
                 <a
-                  href={downloadUrl}
+                  href={latestDownloadUrl}
                   download
                   className='inline-flex items-center justify-center gap-2 rounded-md bg-[#101418] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#26313a]'
                 >
@@ -56,7 +61,26 @@ export default function Home () {
                   >
                     <path d='M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z' />
                   </svg>
-                  Download for Windows
+                  Download for Windows v{latestDownloadVersion}
+                  <span className='rounded bg-emerald-500 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-white'>
+                    New
+                  </span>
+                </a>
+                <a
+                  href={downloadUrl}
+                  download
+                  className='inline-flex items-center justify-center gap-2 rounded-md border border-[#c9d1d9] bg-white px-6 py-3.5 text-sm font-semibold text-[#101418] transition hover:bg-[#e9edf1]'
+                >
+                  <svg
+                    viewBox='0 0 16 16'
+                    width='16'
+                    height='16'
+                    fill='currentColor'
+                    aria-hidden='true'
+                  >
+                    <path d='M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z' />
+                  </svg>
+                  Previous version v{downloadVersion}
                 </a>
               </div>
             </div>

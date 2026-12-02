@@ -1,6 +1,10 @@
 export const defaultSiteUrl = 'https://chewpack.app'
 
 export const downloadUrl = '/downloads/ChewPackSetup-1.1.3.exe'
+export const downloadVersion = '1.1.3'
+
+export const latestDownloadUrl = '/downloads/ChewPackSetup-1.2.4.exe'
+export const latestDownloadVersion = '1.2.4'
 
 export function getSiteUrl () {
   const siteUrl =

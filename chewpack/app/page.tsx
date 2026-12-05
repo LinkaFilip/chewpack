@@ -1,3 +1,4 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { SeoSchema } from './SeoSchema'
 import { SiteHeader } from './SiteHeader'
@@ -7,6 +8,10 @@ import {
   previousDownloadUrl,
   previousDownloadVersion
 } from './site'
+
+export const metadata: Metadata = {
+  alternates: { canonical: '/' }
+}
 
 /*
 const features = [
@@ -45,9 +50,10 @@ export default function Home () {
                 worth chewing on.
               </h1>
               <p className='mt-6 max-w-xl text-lg leading-8 text-[#53616e]'>
-                ChewPack is a free font editor for Windows. Draw glyphs point by
-                point, space and kern them with real words in view, then export
-                OpenType, TrueType or web fonts when they&rsquo;re ready.
+                ChewPack is a free font editor for Windows. Make your own
+                typeface glyph by glyph, space and kern it with real words in
+                view, add OpenType features, then export OTF, TTF or WOFF2 when
+                it&rsquo;s ready.
               </p>
 
               <div className='mt-8 flex flex-col gap-3 sm:flex-row'>

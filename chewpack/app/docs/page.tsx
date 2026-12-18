@@ -14,7 +14,8 @@ import { Keys } from './_components/Keys'
 
 export const metadata: Metadata = {
   title: { absolute: 'ChewPack Docs' },
-  description: `Tutorials, feature reference and keyboard shortcuts for ${product.name}. ${product.tagline}`
+  description: `Tutorials, feature reference and keyboard shortcuts for ${product.name}. ${product.tagline}`,
+  alternates: { canonical: '/docs' }
 }
 
 // Shortcut ids shown in the "everyday shortcuts" strip.

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { documentHref, findGuide, getDocument, getFeature, guides } from '@/content/docs'
+import { documentHref, findGuide, getDocument, getFeature, guideHref, guides } from '@/content/docs'
 import { Breadcrumbs } from '../../_components/Breadcrumbs'
 import { CodeBlock } from '../../_components/CodeBlock'
 import { Keys } from '../../_components/Keys'
@@ -15,7 +15,7 @@ export function generateStaticParams () {
 export async function generateMetadata ({ params }: PageProps<'/docs/guide/[guideId]'>): Promise<Metadata> {
   const guide = findGuide((await params).guideId)
   if (!guide) return {}
-  return { title: guide.title, description: guide.summary }
+  return { title: guide.title, description: guide.summary, alternates: { canonical: guideHref(guide) } }
 }
 
 // Steps hold either CSS or Python; only CSS has lines ending in "{" or ";".

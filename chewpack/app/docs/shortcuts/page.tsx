@@ -14,7 +14,8 @@ import { ShortcutsBrowser } from '../_components/ShortcutsBrowser'
 
 export const metadata: Metadata = {
   title: 'Keyboard shortcuts',
-  description: `All ${shortcuts.length} keyboard shortcuts in ${product.name}, grouped and searchable.`
+  description: `All ${shortcuts.length} keyboard shortcuts in ${product.name}, grouped and searchable.`,
+  alternates: { canonical: '/docs/shortcuts' }
 }
 
 const linkClass = 'font-medium text-[#101418] underline decoration-[#9aa6b2] underline-offset-4 hover:decoration-[#101418]'

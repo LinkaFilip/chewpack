@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import {
   categories,
+  categoryHref,
   documentHref,
   documentsIn,
   featuresIn,
@@ -19,7 +20,7 @@ export function generateStaticParams () {
 export async function generateMetadata ({ params }: PageProps<'/docs/topic/[categoryId]'>): Promise<Metadata> {
   const category = findCategory((await params).categoryId)
   if (!category) return {}
-  return { title: category.title, description: category.summary }
+  return { title: category.title, description: category.summary, alternates: { canonical: categoryHref(category.id) } }
 }
 
 export default async function CategoryPage ({ params }: PageProps<'/docs/topic/[categoryId]'>) {

@@ -32,7 +32,7 @@ export async function generateMetadata ({ params }: PageProps<'/docs/[slug]'>): 
   const { slug } = await params
   const item = findFeature(slug) ?? findDocument(slug)
   if (!item) return {}
-  return { title: item.title, description: item.summary }
+  return { title: item.title, description: item.summary, alternates: { canonical: `/docs/${item.id}` } }
 }
 
 export default async function DocsSlugPage ({ params }: PageProps<'/docs/[slug]'>) {

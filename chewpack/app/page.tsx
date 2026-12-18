@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { SeoSchema } from './SeoSchema'
+import { faqs, SeoSchema } from './SeoSchema'
 import { SiteHeader } from './SiteHeader'
 import {
   latestDownloadUrl,
@@ -95,6 +95,25 @@ export default function Home () {
                 </Link>
               </p>
             </div>
+          </div>
+        </section>
+
+        <section
+          aria-labelledby='faq'
+          className='border-t border-[#d8dde3] bg-white px-4 py-14 sm:px-6 lg:px-8'
+        >
+          <div className='mx-auto w-full max-w-7xl'>
+            <h2 id='faq' className='text-3xl font-semibold tracking-tight'>
+              Questions
+            </h2>
+            <dl className='mt-8 grid max-w-5xl gap-x-12 gap-y-8 md:grid-cols-2'>
+              {faqs.map(({ question, answer }) => (
+                <div key={question}>
+                  <dt className='font-semibold'>{question}</dt>
+                  <dd className='mt-2 leading-7 text-[#53616e]'>{answer}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </section>
 

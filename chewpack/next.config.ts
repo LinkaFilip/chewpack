@@ -7,6 +7,17 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(__dirname),
   },
+  async redirects() {
+    return [
+      {
+        // The Netlify subdomain serves the same site; send it to the real domain.
+        source: '/:path*',
+        has: [{ type: 'host', value: 'chewpack.netlify.app' }],
+        destination: 'https://chewpack.app/:path*',
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

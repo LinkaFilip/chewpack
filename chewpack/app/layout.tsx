@@ -25,7 +25,7 @@ const geistMono = Geist_Mono({
 
 const title = 'ChewPack: Free Font Editor for Windows'
 const description =
-  'Make your own fonts with ChewPack, a free font editor for Windows. Draw glyphs, space and kern, add OpenType features and export OTF, TTF and WOFF2.'
+  'Make your own fonts with ChewPack, a free font editor for Windows. Draw glyphs, space and kern, add OpenType features and export OTF, TTF, WOFF2 and variable fonts.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
@@ -48,6 +48,7 @@ export const metadata: Metadata = {
     'OpenType features',
     'font masters',
     'export OTF TTF WOFF2',
+    'variable font export',
     'edit TTF and OTF fonts',
     'font hinting',
     'font proofing',

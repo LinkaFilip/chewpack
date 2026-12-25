@@ -30,6 +30,7 @@ const softwareApplication = {
     'Language coverage for accented letters',
     'Opens TTF, OTF, WOFF and WOFF2 fonts',
     'Exports OTF, TTF, WOFF2, WOFF and UFO',
+    'Exports variable fonts',
     'Built-in Python scripting'
   ],
   ...(price
@@ -69,7 +70,7 @@ const schema = {
       url: siteUrl,
       name: 'ChewPack: Free Font Editor for Windows',
       description:
-        'Make your own fonts with ChewPack, a free font editor for Windows. Draw glyphs, space and kern, add OpenType features and export OTF, TTF and WOFF2.',
+        'Make your own fonts with ChewPack, a free font editor for Windows. Draw glyphs, space and kern, add OpenType features and export OTF, TTF, WOFF2 and variable fonts.',
       isPartOf: {
         '@id': `${siteUrl}/#website`
       },
@@ -99,7 +100,7 @@ export const faqs = [
   },
   {
     question: 'Which font formats can ChewPack export?',
-    answer: 'ChewPack exports OpenType (OTF), TrueType (TTF), WOFF2 and WOFF for the web, and UFO or VFJ sources for other font editors.'
+    answer: 'ChewPack exports OpenType (OTF), TrueType (TTF) and variable fonts, WOFF2 and WOFF for the web, and UFO or VFJ sources for other font editors.'
   }
 ]
 

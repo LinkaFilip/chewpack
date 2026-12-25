@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { faqs, SeoSchema } from './SeoSchema'
 import { SiteHeader } from './SiteHeader'
 import {
@@ -52,7 +51,7 @@ export default function Home () {
               <p className='mt-6 max-w-xl text-lg leading-8 text-[#53616e]'>
                 ChewPack is a free font editor for Windows. Make your own
                 typeface glyph by glyph, space and kern it with real words in
-                view, add OpenType features, then export OTF, TTF or WOFF2 when
+                view, add OpenType features, then export OTF, TTF, WOFF2 or a variable font when
                 it&rsquo;s ready.
               </p>
 
@@ -84,16 +83,6 @@ export default function Home () {
                   Download previous version (v{previousDownloadVersion})
                 </a>
               </div>
-
-              <p className='mt-5 text-sm text-[#5f6b77]'>
-                Free · Windows 10 and 11 · Opens TTF, OTF and WOFF ·{' '}
-                <Link
-                  href='/docs'
-                  className='underline decoration-[#c9d1d9] underline-offset-4 transition hover:text-[#101418] hover:decoration-[#101418]'
-                >
-                  Read the docs
-                </Link>
-              </p>
             </div>
           </div>
         </section>

@@ -101,6 +101,30 @@ export const faqs = [
   {
     question: 'Which font formats can ChewPack export?',
     answer: 'ChewPack exports OpenType (OTF), TrueType (TTF) and variable fonts, WOFF2 and WOFF for the web, and UFO or VFJ sources for other font editors.'
+  },
+  {
+    question: 'Is ChewPack free?',
+    answer: 'Yes. ChewPack is a free font editor. Download the installer and start making fonts.'
+  },
+  {
+    question: 'Which operating systems does ChewPack run on?',
+    answer: 'ChewPack runs on Windows 10 and Windows 11.'
+  },
+  {
+    question: 'Can I open and edit existing fonts?',
+    answer: 'Yes. ChewPack opens TTF, OTF, WOFF, WOFF2 and TTC fonts as editable projects, so you can change glyphs, spacing and kerning and export them again.'
+  },
+  {
+    question: 'Can ChewPack make variable fonts?',
+    answer: 'Yes. Draw two or more masters, such as a light and a bold, and ChewPack exports a variable font or separate named instances like Medium or Semibold.'
+  },
+  {
+    question: 'Does ChewPack support accented letters and other languages?',
+    answer: 'Yes. Choose the languages your font should cover and ChewPack lists the letters they need, shows your coverage, and builds accented letters from components and anchors.'
+  },
+  {
+    question: 'Can I automate work in ChewPack?',
+    answer: 'Yes. Python 3.13 is built in with a FontParts-style API, so you can script repetitive tasks without installing anything.'
   }
 ]
 

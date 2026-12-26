@@ -13,16 +13,17 @@ export default function sitemap (): MetadataRoute.Sitemap {
     ...[...features, ...documents].map(item => `/docs/${item.id}`)
   ]
 
+  // No lastModified: stamping every page with the build time on each deploy
+  // teaches Google to ignore the dates. Add real per-page dates here if they
+  // ever exist.
   return [
     {
       url: siteUrl,
-      lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 1
     },
     ...docsPaths.map(path => ({
       url: `${siteUrl}${path}`,
-      lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.6
     }))

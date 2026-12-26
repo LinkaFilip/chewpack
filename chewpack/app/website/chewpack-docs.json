@@ -250,7 +250,7 @@
       "summary": "Draw outlines point by point: click for corners, drag for curves.",
       "where": ["Tool rail › Pen (P)"],
       "status": "stable",
-      "body": "Click to place a corner point. Drag while placing a point to pull out its handles and make a curve. Click the first point again to close the contour. Click the end point of an open contour to carry on drawing it.\n\nTips:\n- Put points at the **extremes** of curves (top, bottom, left, right); fonts render best that way, and **Add points at extremes** does it for you.\n- Points snap to the baseline, x-height and other metric lines, and to their overshoot zones if the font has them. While you draw, a segment close to horizontal or vertical snaps straight and shows a thin guide.\n- How close an end must come before it joins is the **join distance** in Settings; raise it for a pen tablet.\n- Press **Esc** to stop drawing.",
+      "body": "Click to place a corner point. Drag while placing a point to pull out its handles and make a curve. Click the first point again to close the contour. Click the end point of an open contour to carry on drawing it.\n\nTips:\n- Put points at the **extremes** of curves (top, bottom, left, right); fonts render best that way, and **Add points at extremes** does it for you.\n- Points snap to the baseline, x-height and other metric lines, and to their overshoot zones if the font has them. While you draw, a segment close to horizontal or vertical snaps straight and shows a thin guide.\n- How close an end must come before it joins is the **join distance** in Settings › Editing; raise it for a pen tablet.\n- Press **Esc** to stop drawing.",
       "shortcuts": ["tool-pen", "cancel"],
       "related": ["points-and-handles", "add-extremes", "settings"],
       "media": []
@@ -322,7 +322,7 @@
       "summary": "Select, nudge, make corners or smooth points, add handles to straight lines.",
       "where": ["Tool rail › Select (V)", "Contour › Point type", "Inspector › Point"],
       "status": "stable",
-      "body": "- **Click** a point to select it, **Shift+click** to add to the selection, **drag** to box-select. **Edit › Invert selection** (Ctrl+Shift+I) swaps what's selected.\n- **Double-click** a segment to select its whole contour. **Drag a segment** to move it with its two points.\n- **Arrow keys** nudge by 1 unit, **Shift+arrows** by 10. Both steps can be changed in **Settings**.\n- **Alt+click** a straight segment to give it handles and turn it into a curve.\n- **Alt+drag** a smooth point to slide it between its handles.\n- **Contour › Point type** makes points corners (Ctrl+Alt+G), smooth (Ctrl+Alt+N), symmetric, tangent or genius; the Inspector has the same buttons.\n- While dragging a point, it snaps to metric lines and, if the font has them, overshoot zones; hold **Alt** to snap to the plain lines only.",
+      "body": "- **Click** a point to select it, **Shift+click** to add to the selection, **drag** to box-select. **Edit › Invert selection** (Ctrl+Shift+I) swaps what's selected.\n- **Double-click** a segment to select its whole contour. **Drag a segment** to move it with its two points.\n- **Arrow keys** nudge by 1 unit, **Shift+arrows** by 10. Both steps can be changed in **Settings › Editing**.\n- **Alt+click** a straight segment to give it handles and turn it into a curve.\n- **Alt+drag** a smooth point to slide it between its handles.\n- **Contour › Point type** makes points corners (Ctrl+Alt+G), smooth (Ctrl+Alt+N), symmetric, tangent or genius; the Inspector has the same buttons.\n- While dragging a point, it snaps to metric lines and, if the font has them, overshoot zones; hold **Alt** to snap to the plain lines only.",
       "shortcuts": ["shift-click-select", "invert-selection", "double-click-contour", "drag-segment", "nudge", "nudge-10", "alt-click-handles", "slide-smooth-point", "make-corners", "make-smooth", "alt-snap-plain"],
       "related": ["point-types", "slide-smooth-point", "remove-points", "selection-actions"],
       "media": []
@@ -394,7 +394,7 @@
       "summary": "See distances and handle lengths on the canvas.",
       "where": ["View › Measurements", "File › Settings… › Editing"],
       "status": "stable",
-      "body": "**View › Measurements** shows measurement arrows on the canvas, to check stem widths and distances at a glance. In **Settings**, you can also show **handle length labels**, set the arrow length, and hide the side bearing numbers beside the glyph.\n\nTo measure across a curved or slanted stroke, use the **Measure** tool (D). Click the length of a selected straight segment to type a new one.",
+      "body": "**View › Measurements** shows measurement arrows on the canvas, to check stem widths and distances at a glance. In **Settings › Editing**, you can also show **handle length labels**, set the arrow length, and hide the side bearing numbers beside the glyph.\n\nTo measure across a curved or slanted stroke, use the **Measure** tool (D). Click the length of a selected straight segment to type a new one.",
       "shortcuts": [],
       "related": ["settings", "measure-tool", "segment-length"],
       "media": []
@@ -490,11 +490,10 @@
       "summary": "A line of text under the editor shows the glyph in context while you draw.",
       "where": ["Glyph editor, below the canvas"],
       "status": "stable",
-      "body": "Below the canvas, a line of set type shows the glyph you're editing (in the accent colour) between letters you've drawn, the way type designers proof a letter. It updates as you drag. If that's slow on a big font, turn off **View › Live preview updates**: previews then update when you let go.\n\nSwitch it between **Proof** (the automatic proof around your glyph) and **Text line** (the text typed above the editor). In **Settings › Live preview text** you can write your own proof, with **#** standing for the glyph you're editing, as in `HH#HH OO#OO`.\n\nThe preview and the editor's text line apply the font's features, so ligatures and alternates show as they will in apps; only the glyph you're editing stays as typed. Double-click a ligature in the line to open it.",
+      "body": "Below the canvas, a line of set type shows the glyph you're editing (in the accent colour) between letters you've drawn, the way type designers proof a letter. It updates as you drag. If that's slow on a big font, turn off **View › Live preview updates**: previews then update when you let go.\n\nThe buttons in its top-left corner switch it between **Proof** (the automatic proof around your glyph) and **Text line** (the text typed above the editor). In **Settings › Editing › Live preview text** you can write your own proof, with **#** standing for the glyph you're editing, as in `HH#HH OO#OO`.\n\nThe preview and the editor's text line apply the font's features, so ligatures and alternates show as they will in apps; only the glyph you're editing stays as typed. Double-click a ligature in the line to open it.",
       "shortcuts": [],
       "related": ["opentype-features", "proofing-workspace", "settings"],
-      "media": [],
-      "verify": ["Where the Proof / Text line switch sits under the canvas (Canva.xaml has Proof and Text line toggle buttons); asked the user 2026-12-26, not answered yet."]
+      "media": []
     },
 
     {
@@ -550,9 +549,9 @@
       "category": "path-tools",
       "title": "Remove redundant points",
       "summary": "Clean up outlines opened from TrueType fonts, which bring a point for every quadratic curve.",
-      "where": ["Contour › Points › Remove redundant points…", "File › Settings… › Remove redundant points when opening TrueType fonts"],
+      "where": ["Contour › Points › Remove redundant points…", "File › Settings… › General › Remove redundant points when opening TrueType fonts"],
       "status": "stable",
-      "body": "A TrueType font stores curves as quadratics, so an **o** opened from a .ttf can have 8 or more points where you'd draw 4. **Remove redundant points** keeps corners, ends and extremes (adding any missing extremes) and redraws each run of curves between them with as few points as possible, within a **most deviation** you set in font units. **Preview** shows the result before you apply it.\n\nIt works on the selected points, or the whole glyph when nothing is selected, in the master you're editing. Outlines you drew yourself rarely have points to spare.\n\nBy default ChewPack does this for you when it opens a TrueType font, moving outlines by no more than 0.15% of the em. Turn it off in **Settings** to keep every point. OpenType (CFF) fonts open exactly as drawn either way.",
+      "body": "A TrueType font stores curves as quadratics, so an **o** opened from a .ttf can have 8 or more points where you'd draw 4. **Remove redundant points** keeps corners, ends and extremes (adding any missing extremes) and redraws each run of curves between them with as few points as possible, within a **most deviation** you set in font units. **Preview** shows the result before you apply it.\n\nIt works on the selected points, or the whole glyph when nothing is selected, in the master you're editing. Outlines you drew yourself rarely have points to spare.\n\nBy default ChewPack does this for you when it opens a TrueType font, moving outlines by no more than 0.15% of the em. Turn it off in **Settings › General** to keep every point. OpenType (CFF) fonts open exactly as drawn either way.",
       "shortcuts": [],
       "related": ["open-fonts", "add-extremes", "settings"],
       "media": []
@@ -783,10 +782,10 @@
       "summary": "Name a glyph a.sc, f_i or g.ss01 and the feature is written for you.",
       "where": ["Font › Features…"],
       "status": "stable",
-      "body": "ChewPack writes features from glyph names: `.sc` suffixes give small caps, names like `f_i` give ligatures, `.ss01`–`.ss20` give stylistic sets, `.salt` gives stylistic alternates, and so on. Code you write yourself takes precedence for the same feature. You can turn automatic features off and see the code they produce.\n\nStick to the standard suffixes. A glyph with a suffix you made up may not show up in every app: InDesign, for example, won't offer it.",
+      "body": "ChewPack writes features from glyph names: `.sc` suffixes give small caps, names like `f_i` or `c_t.liga` give ligatures, `.ss01`–`.ss20` give stylistic sets, `.salt` gives stylistic alternates, and an alternate such as `caron.alt1` goes into stylistic alternates (`salt`) and Access All Alternates (`aalt`). Code you write yourself takes precedence for the same feature. You can turn automatic features off and see the code they produce. For a font with a few ligatures and alternates it looks like this:\n\n```fea\nlookup liga_1 {\n    sub f f i by f_f_i;\n    sub f i by uniFB01;\n    sub c t by c_t.liga;\n} liga_1;\n\nlookup salt_1 {\n    sub uni02C7 from [caron.alt1];\n} salt_1;\n\nlookup ss01_1 {\n    sub G by G.ss01;\n    sub J by J.ss01;\n} ss01_1;\n\nfeature liga { # Standard Ligatures\n    lookup liga_1;\n} liga;\n\nfeature salt { # Stylistic Alternates\n    lookup salt_1;\n} salt;\n\nfeature ss01 { # Stylistic Set 1\n    lookup ss01_1;\n} ss01;\n```\n\nStick to the standard suffixes. A glyph with a suffix you made up may not show up in every app: InDesign, for example, won't offer it.",
       "shortcuts": [],
       "related": ["unencoded-glyphs", "opentype-features"],
-      "verify": ["Whether sub-suffixes such as aalt_1, and dlig, are recognised (AutomaticFeatures.cs); .liga, .ss01 and .salt are confirmed (user, 2026-12-26)."],
+      "verify": ["Whether discretionary ligatures (dlig) are written from glyph names, and with which suffix. Confirmed (user, 2026-12-26): .liga, .ss01, .salt, .alt1 -> salt and aalt."],
       "media": []
     },
     {
@@ -896,7 +895,7 @@
       "summary": "Open TTF, OTF, WOFF, WOFF2, TTC and FontLab VFJ files as editable projects.",
       "where": ["File › Open font… (Ctrl+O)", "File › Import › Font file…", "Drop a file on the window"],
       "status": "stable",
-      "body": "ChewPack opens **TTF, OTF (CFF and CFF2), WOFF, WOFF2** and **TTC/OTC** collections (the first font) as a new project, with outlines, metrics, kerning and features. A **variable font** opens at its default style. Outlines from TrueType fonts are cleaned of the extra points their quadratic curves need (see **Remove redundant points**; you can turn that off in Settings).\n\nFontLab **.vfj** files open with every master on the weight axis, components, anchors, linked metrics, each master's kerning, classes and feature code. Anything ChewPack can't bring over, such as axes other than weight, is listed when the file opens.\n\nYou can also **drag** projects and font files onto a font window or the start screen. Several at once open in windows of their own.\n\nOpening a font from an open one replaces it in the same window, after asking to save. Turn on **Settings › Open fonts in a new window** to give each font its own window.\n\nOnly open fonts you have the right to modify; check the font's licence.",
+      "body": "ChewPack opens **TTF, OTF (CFF and CFF2), WOFF, WOFF2** and **TTC/OTC** collections (the first font) as a new project, with outlines, metrics, kerning and features. A **variable font** opens at its default style. Outlines from TrueType fonts are cleaned of the extra points their quadratic curves need (see **Remove redundant points**; you can turn that off in Settings › General).\n\nFontLab **.vfj** files open with every master on the weight axis, components, anchors, linked metrics, each master's kerning, classes and feature code. Anything ChewPack can't bring over, such as axes other than weight, is listed when the file opens.\n\nYou can also **drag** projects and font files onto a font window or the start screen. Several at once open in windows of their own.\n\nOpening a font from an open one replaces it in the same window, after asking to save. Turn on **Settings › General › Open fonts in a new window** to give each font its own window.\n\nOnly open fonts you have the right to modify; check the font's licence.",
       "shortcuts": ["open-font"],
       "related": ["export-font", "remove-redundant-points", "import-master", "import-kerning", "settings"],
       "media": []
@@ -1016,7 +1015,7 @@
       "category": "interface",
       "title": "Appearance",
       "summary": "Light, or a dark interface where letters stay on white paper.",
-      "where": ["File › Settings…"],
+      "where": ["File › Settings… › General"],
       "status": "stable",
       "body": "Choose **Light** (white everywhere) or **Dark interface, white canvas**: menus, panels and dialogs go dark, while letters stay on white paper so they look the size and weight they print. The change applies immediately.",
       "shortcuts": [],
@@ -1030,10 +1029,9 @@
       "summary": "Canvas background, measurements, previews, nudge steps, point size, opening fonts and appearance.",
       "where": ["File › Settings…"],
       "status": "stable",
-      "body": "- **Opening fonts**: **Remove redundant points when opening TrueType fonts** (on by default), and **Open fonts in a new window** (off: opening or creating a font replaces the one in the window, after asking to save).\n- **Editing**: show a reference when a glyph is empty, handle length labels, measurement arrows and their length, the **side bearing values** beside the glyph, space for the preview, open a single glyph in an existing window.\n- **Live preview**: show it under the canvas, and the **live preview text** (empty for the automatic proof; **#** stands for the glyph you're editing, as in `HH#HH OO#OO`).\n- **Nudge steps**: how far the **arrow keys** and **Shift+arrow keys** move a selection, in font units.\n- **Join distance**: how close, in screen pixels, an end must come to another before they join (12 is standard; larger suits a pen tablet).\n- **Point size**: Small, Standard, Large or Extra large points and handles; larger ones are easier to grab.\n- **Canvas background**: a grid when zoomed in and dots otherwise, grid always, dots always, or nothing.\n- **Appearance**: light or dark interface.",
+      "body": "Settings has three tabs.\n\n**General**\n\n- **Appearance**: light or dark interface.\n- Show a reference when a glyph is empty.\n- **Remove redundant points when opening TrueType fonts** (on by default).\n- **Open fonts in a new window** (off: opening or creating a font replaces the one in the window, after asking to save).\n\n**Canvas**\n\n- **Canvas background**: a grid when zoomed in and dots otherwise, grid always, dots always, or nothing.\n- **Point size**: Small, Standard, Large or Extra large points and handles; larger ones are easier to grab.\n\n**Editing**\n\n- **Measurements**, measurement arrows and their length, handle length labels, and the **side bearing values** on the canvas.\n- **Live preview** under the canvas, and the **live preview text** (empty for the automatic proof; **#** stands for the glyph you're editing, as in `HH#HH OO#OO`).\n- **Nudge steps**: how far the **arrow keys** (1 to start with) and **Shift+arrow keys** (10) move a selection, in font units.\n- **Join distance**: how close, in screen pixels, an end must come to another before they join (12 is standard; larger suits a pen tablet).\n- Space for the preview, and opening a single glyph in an existing window.",
       "shortcuts": [],
       "related": ["appearance", "measurements", "open-fonts", "remove-redundant-points"],
-      "verify": ["Settings has three tabs: General, Canvas, Editing (user, 2026-12-26). Still open: which options sit on which tab, and where the light/dark appearance option is."],
       "media": []
     }
   ],

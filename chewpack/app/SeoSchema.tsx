@@ -88,43 +88,43 @@ const schema = {
 export const faqs = [
   {
     question: 'What is ChewPack?',
-    answer: 'ChewPack is font creation software for designers who want to create original typefaces instead of only using existing fonts.'
+    answer: 'A font editor. You draw the letters, space and kern them, and export a font you can install or use on a website.'
   },
   {
     question: 'Who is ChewPack for?',
-    answer: 'ChewPack is made for graphic designers, brand designers, lettering artists, type-design students, creative freelancers and small studios.'
+    answer: 'Anyone drawing their own typeface, whether that\'s your first font or your tenth.'
   },
   {
     question: 'Can I create a font from my own lettering?',
-    answer: 'ChewPack is designed to help you turn original letterforms into a usable font by drawing, refining, spacing and testing glyphs.'
+    answer: 'Yes. Draw each letter with the pen and shape tools, then space it and test it in real words.'
   },
   {
     question: 'Which font formats can ChewPack export?',
-    answer: 'ChewPack exports OpenType (OTF), TrueType (TTF) and variable fonts, WOFF2 and WOFF for the web, and UFO or VFJ sources for other font editors.'
+    answer: 'OTF, TTF and variable fonts for desktop use, WOFF2 and WOFF for the web, and UFO or VFJ if you want to continue in another editor.'
   },
   {
     question: 'Is ChewPack free?',
-    answer: 'Yes. ChewPack is a free font editor. Download the installer and start making fonts.'
+    answer: 'Yes.'
   },
   {
     question: 'Which operating systems does ChewPack run on?',
-    answer: 'ChewPack runs on Windows 10 and Windows 11.'
+    answer: 'Windows 10 and 11. There\'s no Mac or Linux version at the moment.'
   },
   {
     question: 'Can I open and edit existing fonts?',
-    answer: 'Yes. ChewPack opens TTF, OTF, WOFF, WOFF2 and TTC fonts as editable projects, so you can change glyphs, spacing and kerning and export them again.'
+    answer: 'Yes. Open a TTF, OTF, WOFF, WOFF2 or TTC file and it becomes a project you can edit like any other.'
   },
   {
     question: 'Can ChewPack make variable fonts?',
-    answer: 'Yes. Draw two or more masters, such as a light and a bold, and ChewPack exports a variable font or separate named instances like Medium or Semibold.'
+    answer: 'Yes. Draw a light and a bold master and export a variable font, or separate styles such as Medium and Semibold.'
   },
   {
     question: 'Does ChewPack support accented letters and other languages?',
-    answer: 'Yes. Choose the languages your font should cover and ChewPack lists the letters they need, shows your coverage, and builds accented letters from components and anchors.'
+    answer: 'Yes. Pick the languages you want to support and ChewPack shows which letters are still missing. Accented letters are built from the base letter and the accent, so you draw each accent once.'
   },
   {
-    question: 'Can I automate work in ChewPack?',
-    answer: 'Yes. Python 3.13 is built in with a FontParts-style API, so you can script repetitive tasks without installing anything.'
+    question: 'Can I script ChewPack?',
+    answer: 'Yes, in Python 3.13, which comes built in.'
   }
 ]
 

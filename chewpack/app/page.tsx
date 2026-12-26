@@ -31,7 +31,7 @@ const features = [
   },
   {
     title: 'Masters and variable fonts',
-    text: 'Draw a light and a bold master, blend everything in between, and export named instances or a single variable font.',
+    text: 'Draw a light and a bold master and get every weight in between. Export them as separate styles or as one variable font.',
     href: '/docs/topic/masters'
   },
   {
@@ -71,7 +71,7 @@ const steps = [
   },
   {
     title: 'Check and export',
-    text: 'Check font finds missing names, broken features and stray points. Then export a font you can install and use.'
+    text: 'Check font catches missing names, broken features and stray points before you export.'
   }
 ]
 
@@ -93,9 +93,6 @@ export default function Home () {
 
           <div className='flex flex-1 items-center py-10'>
             <div className='w-full max-w-3xl'>
-              <p className='mb-5 text-sm font-semibold uppercase tracking-wide text-[#53616e]'>
-                Free font editor for Windows
-              </p>
               <h1 className='text-5xl font-semibold leading-[0.98] tracking-tight text-[#101418] sm:text-6xl lg:text-7xl'>
                 Make fonts
                 <br />
@@ -146,26 +143,20 @@ export default function Home () {
         >
           <div className='mx-auto w-full max-w-7xl'>
             <h2 id='features' className='text-3xl font-semibold tracking-tight'>
-              Everything you need to make a font
+              What&rsquo;s in it
             </h2>
-            <p className='mt-4 max-w-2xl leading-7 text-[#53616e]'>
-              ChewPack covers the whole job of type design, from the first
-              outline to a finished font file.
-            </p>
             <div className='mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-4'>
               {features.map(feature => (
                 <article
                   key={feature.title}
-                  className='flex flex-col rounded-lg border border-[#dce2e8] bg-[#fbfcfd] p-6'
+                  className='rounded-lg border border-[#dce2e8] bg-[#fbfcfd] p-6'
                 >
-                  <h3 className='text-lg font-semibold'>{feature.title}</h3>
-                  <p className='mt-3 flex-1 leading-7 text-[#5f6b77]'>{feature.text}</p>
-                  <Link
-                    href={feature.href}
-                    className='mt-4 text-sm font-semibold text-[#101418] underline underline-offset-4 hover:text-[#26313a]'
-                  >
-                    Read the docs<span className='sr-only'> on {feature.title.toLowerCase()}</span>
-                  </Link>
+                  <h3 className='text-lg font-semibold'>
+                    <Link href={feature.href} className='hover:underline hover:underline-offset-4'>
+                      {feature.title}
+                    </Link>
+                  </h3>
+                  <p className='mt-3 leading-7 text-[#5f6b77]'>{feature.text}</p>
                 </article>
               ))}
             </div>
@@ -178,13 +169,13 @@ export default function Home () {
         >
           <div className='mx-auto w-full max-w-7xl'>
             <h2 id='how-it-works' className='text-3xl font-semibold tracking-tight'>
-              How to make your own font
+              Making a font in ChewPack
             </h2>
             <ol className='mt-8 grid gap-8 md:grid-cols-2 lg:grid-cols-4'>
               {steps.map((step, index) => (
                 <li key={step.title}>
                   <span className='text-sm font-semibold text-[#53616e]'>
-                    Step {index + 1}
+                    {index + 1}
                   </span>
                   <h3 className='mt-1 text-lg font-semibold'>{step.title}</h3>
                   <p className='mt-2 leading-7 text-[#5f6b77]'>{step.text}</p>
@@ -192,11 +183,12 @@ export default function Home () {
               ))}
             </ol>
             <p className='mt-8 leading-7 text-[#53616e]'>
-              New to ChewPack?{' '}
-              <Link href='/docs' className='font-semibold text-[#101418] underline underline-offset-4'>
-                Start with the documentation
-              </Link>
-              .
+              Never drawn a letter before? The{' '}
+              <Link href='/docs/guide/first-letter' className='font-semibold text-[#101418] underline underline-offset-4'>
+                first-letter guide
+              </Link>{' '}
+              takes about 15 minutes: start a font, draw a lowercase a and
+              space it.
             </p>
           </div>
         </section>
@@ -207,7 +199,7 @@ export default function Home () {
         >
           <div className='mx-auto w-full max-w-7xl'>
             <h2 id='at-a-glance' className='text-3xl font-semibold tracking-tight'>
-              At a glance
+              Details
             </h2>
             <dl className='mt-8 grid max-w-3xl divide-y divide-[#e3e7ec] border-y border-[#e3e7ec]'>
               {specs.map(spec => (

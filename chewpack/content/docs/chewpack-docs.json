@@ -92,10 +92,9 @@
       "summary": "Exact numbers for the selected point, the glyph's bounds, spacing, kerning, masters and layers.",
       "where": ["Window › Inspector"],
       "status": "stable",
-      "body": "The Inspector shows what's selected in the glyph editor and lets you type exact values:\n\n- **Point**: position, and its type: **Corner**, **Smooth**, **Symmetric**, **Tangent** or **Genius**, plus **X**/**Y** to make it follow its neighbours.\n- **Guide**: add a guide, an angled guide, or one at a height.\n- **Bounds**: the size and position of the selection, or the whole glyph.\n- **Spacing**: advance width and side bearings (LSB/RSB). These also take links like `=n`.\n- **Kerning**: the glyph's kerning groups, and exceptions for a single pair.\n- **Masters** and **Layers**: duplicate or delete a master's version of the glyph, and pick a background glyph.\n\nEvery number field accepts arrow keys to step the value.",
+      "body": "The Inspector shows what's selected in the glyph editor and lets you type exact values:\n\n- **Point**: position, and its type: **Corner**, **Smooth**, **Symmetric**, **Tangent** or **Genius**, plus **X**/**Y** to make it follow its neighbours.\n- **Guide**: add a guide, an angled guide, or one at a height.\n- **Bounds**: the size and position of the selection, or the whole glyph.\n- **Spacing**: advance width and side bearings (LSB/RSB). These also take links like `=n`.\n- **Kerning**: the glyph's kerning groups, and exceptions for a single pair.\n- **Masters** and **Layers**: duplicate or delete a master's version of the glyph, and pick a background glyph.\n\nIn every number field, the **Up** and **Down** arrow keys step the value.",
       "shortcuts": [],
       "related": ["point-types", "side-bearings", "kerning-groups", "masters"],
-      "verify": ["Arrow keys step number fields (from NumericFieldStepping; confirm the keys)."],
       "media": []
     },
 
@@ -118,10 +117,9 @@
       "summary": "Every glyph of the font, by script and section, with accented letters kept beside their base.",
       "where": ["Main window"],
       "status": "stable",
-      "body": "The grid shows the glyphs of your font as tiles. The sidebar lists:\n\n- **This font**: the sections of the scripts your font uses (only those).\n- **Masters**: switch the master the grid shows; double-click one to edit it.\n- **Flags**: glyphs you marked Redraw, In progress or Approved.\n- **Smart lists**: glyphs that need attention.\n\nAccented letters sit on the same row as their base letter, so **A Á Ä Å** read together. Every glyph in the font has a home section, including ones you added yourself.\n\nDouble-click a tile to open it in a glyph tab. **Ctrl+click** adds tiles to the selection and **Shift+click** selects a range; double-clicking with several selected opens them together as a line of text. **Drag** a tile onto another to move the glyph there (ChewPack asks before replacing one). **Delete** removes the selected glyphs after asking; glyphs that use them as components keep their shape. Right-click a tile for more, such as drafting an undrawn letter from a relative.",
+      "body": "The grid shows the glyphs of your font as tiles. The sidebar lists:\n\n- **This font**: the sections of the scripts your font uses (only those).\n- **Masters**: switch the master the grid shows; double-click one to edit it.\n- **Flags**: glyphs you marked Redraw, In progress or Approved.\n- **Smart lists**: glyphs that need attention.\n\nAccented letters sit on the same row as their base letter, so **A Á Ä Å** read together. Every glyph in the font has a home section, including ones you added yourself.\n\nDouble-click a tile to open it in a glyph tab. **Ctrl+click** adds tiles to the selection and **Shift+click** selects a range; double-clicking with several selected opens them together, first creating any that aren't in the font yet. **Drag** a tile onto another to move the glyph there (ChewPack asks before replacing one). **Delete** removes the selected glyphs after asking; glyphs that use them as components keep their shape. Right-click a tile for more, such as drafting an undrawn letter from a relative.",
       "shortcuts": ["next-glyph", "previous-glyph"],
       "related": ["glyph-flags", "smart-lists", "draft-from-relatives", "undrawn-previews"],
-      "verify": ["Double-click with several tiles selected opens a run preview (from UI_INTERACTION_INVENTORY.md; confirm wording)."],
       "media": []
     },
     {
@@ -203,10 +201,9 @@
       "summary": "Put accented letters together from their base letter and accent in one click.",
       "where": ["Glyph grid › Can be built filter", "Glyph grid › Build selected", "Glyph grid › “can be built from components” bar › Build", "Font › Font info… › Languages › Build"],
       "status": "stable",
-      "body": "Once you've drawn a base letter and its accent, the accented letters that use them **can be built**: ChewPack puts each one together from components, so **é** follows whenever you change **e** or the acute.\n\n- When the section you're looking at has letters that can be built, a bar above the grid names them (\"Á Ä Å can be built from components\") with a **Build** button for all of them.\n- The **Can be built** filter shows just those letters; select some and click **Build selected**.\n- **Font Info › Languages** has a **Build** button beside each language with letters that can be built.\n\nAccents are placed by the letters' anchors when you've set them. A few letters follow rules of their own: accented **i** and **j** use the dotless forms, and **ď ť ľ Ľ** take their caron beside the stem.",
+      "body": "Once you've drawn a base letter and its accent, the accented letters that use them **can be built**: ChewPack puts each one together from components, so **é** follows whenever you change **e** or the acute.\n\n- When the section you're looking at has letters that can be built, a bar above the grid names them (\"Á Ä Å can be built from components\") with a **Build** button for all of them.\n- The **Can be built** filter shows just those letters; select some and click **Build selected**.\n- **Font Info › Languages** has a **Build** button beside each language with letters that can be built.\n\nAccents are placed by the letters' anchors when you've set them; without anchors, ChewPack puts each accent where it judges best. A few letters follow rules of their own: accented **i** and **j** use the dotless forms, and **ď ť ľ Ľ** take their caron beside the stem.",
       "shortcuts": [],
       "related": ["components-anchors", "undrawn-previews", "dotless-letters", "vertical-caron", "languages"],
-      "verify": ["How accents are placed when the letters have no anchors."],
       "media": []
     },
     {
@@ -241,7 +238,7 @@
       "summary": "Fourteen tools on the rail, each with a one-letter key.",
       "where": ["Tool rail", "View › Tool"],
       "status": "stable",
-      "body": "| Tool | Key | What it does |\n| --- | --- | --- |\n| Select | V | Click points, drag to box-select. |\n| Transform | S | Drag the handles around the selection; Alt keeps proportions. |\n| Slant | I | Click a pivot, drag the angle. |\n| Rotate | T | Drag to turn round the pivot, Shift in 15° steps; click to move the pivot. |\n| Pen | P | Click to add points, click the first point to close. |\n| Rectangle | B | Drag to draw. |\n| Ellipse | O | Drag to draw. |\n| Knife | X | Click or drag across contours to cut; Shift cuts through. |\n| Fill | F | Click a region to fill it; Alt+click makes a hole. |\n| Metrics | M | Drag side bearings, font heights and overshoot edges. |\n| Kerning | K | Drag the slider between two letters. |\n| Measure | D | Point at an outline to measure square across it; click keeps it. |\n| Hand | H | Drag to move around. |\n| Zoom | Z | Click to zoom in, Alt+click to zoom out. |\n\nThe tool keys work while the glyph editor has focus. Hover a tool for a reminder.",
+      "body": "| Tool | Key | What it does |\n| --- | --- | --- |\n| Select | V | Click points, drag to box-select; drag out of a ruler to add a guide. |\n| Transform | S | Drag the handles around the selection; Alt keeps proportions. |\n| Slant | I | Click a pivot, drag the angle. |\n| Rotate | T | Drag to turn round the pivot, Shift in 15° steps; click to move the pivot. |\n| Pen | P | Click to add points, click the first point to close. |\n| Rectangle | B | Drag to draw. |\n| Ellipse | O | Drag to draw. |\n| Knife | X | Click or drag across contours to add points; Shift cuts through. |\n| Fill | F | Click a region to fill it; Alt+click makes a hole. |\n| Metrics | M | Drag side bearings, font heights and overshoot edges. |\n| Kerning | K | Drag the slider between two letters. |\n| Measure | D | Point at an outline to measure square across it; click keeps it. |\n| Hand | H | Drag to move around. |\n| Zoom | Z | Click to zoom in, Alt+click to zoom out. |\n\nThe tool keys work while the glyph editor has focus. Hover a tool for a reminder.",
       "shortcuts": ["tool-select", "tool-transform", "tool-slant", "tool-rotate", "tool-pen", "tool-rectangle", "tool-ellipse", "tool-knife", "tool-fill", "tool-metrics", "tool-kerning", "tool-measure", "tool-hand", "tool-zoom"],
       "related": ["pen-tool", "fill-tool", "knife-tool", "transform-slant", "rotate-tool", "measure-tool"],
       "media": []
@@ -274,13 +271,12 @@
       "id": "knife-tool",
       "category": "drawing",
       "title": "Knife",
-      "summary": "Cut contours along a line.",
+      "summary": "Add points or cut contours along a line.",
       "where": ["Tool rail › Knife (X)"],
       "status": "stable",
-      "body": "Click or drag across contours to cut them where the line crosses. Hold **Shift** to cut through, splitting the shape into separate pieces.",
+      "body": "Click or drag across contours to add points where the line crosses them. Hold **Shift** to cut through: the contour breaks there, leaving two separate ends you can move apart.",
       "shortcuts": ["tool-knife"],
       "related": ["overlap"],
-      "verify": ["Exact Shift behaviour ('cuts through' per the tooltip; code calls it splitContours)."],
       "media": []
     },
     {
@@ -389,7 +385,6 @@
       "body": "A Tunni line joins the ends of a curve's two handles. Dragging it changes both handles together, keeping the curve's balance. It's a quick way to make a curve fuller or flatter. Press **L** to show or hide them.",
       "shortcuts": ["tunni-lines"],
       "related": ["points-and-handles"],
-      "verify": ["Whether Tunni lines can be dragged in ChewPack or are display-only."],
       "media": []
     },
     {
@@ -423,10 +418,9 @@
       "summary": "Click the length of a straight segment and type the length you want.",
       "where": ["Glyph editor › select one straight segment › click its length label"],
       "status": "stable",
-      "body": "Select one straight segment and its length shows beside it. **Click the label**, type a new length and press **Enter** (**Esc** cancels). Type **+10** or **-10** to change it by that much.\n\nThe end that moves is the one farther from the glyph's centre, and every point of the contour beyond it moves too, so a stem gets wider outwards instead of shifting. A segment centred on the glyph grows both ways; an upright one grows upwards.",
+      "body": "Select one straight segment and its length shows beside it, whether or not **View › Measurements** is on. **Click the label**, type a new length and press **Enter** (**Esc** cancels). Type **+10** or **-10** to change it by that much.\n\nThe end that moves is the one farther from the glyph's centre, and every point of the contour beyond it moves too, so a stem gets wider outwards instead of shifting. A segment centred on the glyph grows both ways; an upright one grows upwards.",
       "shortcuts": [],
       "related": ["measure-tool", "points-and-handles"],
-      "verify": ["Whether the length label needs View › Measurements switched on."],
       "media": []
     },
     {
@@ -460,10 +454,9 @@
       "summary": "Paste a sketch or a scan into the editor and draw over it.",
       "where": ["Edit › Paste (Ctrl+V) with a picture on the clipboard", "Glyph editor › Reference image panel"],
       "status": "stable",
-      "body": "Copy a picture (from Photoshop, a browser, a screenshot tool…) and paste it with **Ctrl+V** in the glyph editor: it comes in as a **reference image** behind your outlines.\n\nSelect the image to open its panel:\n\n- **Show** hides or shows it.\n- **Lock** keeps it in place, so you can't drag it by accident while drawing.\n- Type its **width** (in font units), **scale** (in percent) and **rotation** (in degrees, clockwise).\n\nAn unlocked image can be dragged, resized with the **Transform** tool and turned with the **Rotate** tool.",
+      "body": "Copy a picture (from Photoshop, a browser, a screenshot tool…) and paste it with **Ctrl+V** in the glyph editor: it comes in as a **reference image** behind your outlines.\n\nSelect the image to open its panel:\n\n- **Show** hides or shows it.\n- **Lock** keeps it in place, so you can't drag it by accident while drawing.\n- Type its **width** (in font units), **scale** (in percent) and **rotation** (in degrees, clockwise).\n\nAn unlocked image can be dragged, resized with the **Transform** tool and turned with the **Rotate** tool.\n\nReference images belong to the editor's text line, not to a single glyph, and they're never exported.",
       "shortcuts": ["paste"],
       "related": ["background-glyph", "rotate-tool"],
-      "verify": ["Whether reference images are left out of every export (they should be: confirm).", "Whether an image belongs to one glyph or to the editor's text line (code: 'Reference images belong to the line, not the glyph')."],
       "media": []
     },
     {
@@ -501,7 +494,7 @@
       "shortcuts": [],
       "related": ["opentype-features", "proofing-workspace", "settings"],
       "media": [],
-      "verify": ["Where the Proof / Text line switch sits (Canva.xaml has Proof and Text line toggle buttons)."]
+      "verify": ["Where the Proof / Text line switch sits under the canvas (Canva.xaml has Proof and Text line toggle buttons); asked the user 2026-12-26, not answered yet."]
     },
 
     {
@@ -583,10 +576,9 @@
       "summary": "Bracketed, slab, hairline and wedge serifs, sized per master, or a serif you draw yourself.",
       "where": ["Font › Serifs…", "Contour › Serifs › Serif styles…", "Contour › Serifs › Make serif style from selection…"],
       "status": "stable",
-      "body": "**Font › Serifs…** lists the font's serif styles. Start one from **New**:\n\n- **Bracketed** suits most book faces: a serif joined to the stem with a curved bracket.\n- **Slab** and **Hairline** have no bracket.\n- **Wedge** is a triangle.\n\nEach style has its sizes in font units, such as how far the serif sticks out past the stem (**overhang**), its thickness at the tip, and for bracketed serifs how far the bracket reaches up the stem and out along the serif. Heavier masters usually want heavier serifs, so a master can have **its own sizes**; masters without them share one set. **Lean with italic stems** makes serifs slant with stems that lean up to 30°.\n\nTo use a serif you drew, select it and choose **Contour › Serifs › Make serif style from selection…**. Changing a style refits every serif placed with it, in the whole font.",
+      "body": "**Font › Serifs…** lists the font's serif styles. Start one from **New**:\n\n- **Bracketed** suits most book faces: a serif joined to the stem with a curved bracket.\n- **Slab** and **Hairline** have no bracket.\n- **Wedge** is a triangle.\n\nEach style has its sizes in font units, and which ones depends on the kind: for example how far the serif sticks out past the stem (**overhang**), its thickness at the tip, and for bracketed serifs how far the bracket reaches up the stem and out along the serif. Heavier masters usually want heavier serifs, so a master can have **its own sizes**; masters without them share one set. **Lean with italic stems** makes serifs slant with stems that lean up to 30°.\n\nTo use a serif you drew, select it and choose **Contour › Serifs › Make serif style from selection…**. Changing a style refits every serif placed with it, in the whole font.",
       "shortcuts": [],
       "related": ["serifs", "masters"],
-      "verify": ["Exact field list per style kind in the Serifs window (code labels: OVERHANG, TIP THICKNESS, BRACKET HEIGHT, BRACKET REACH, CURVE %, HEIGHT ON THE STEM)."],
       "media": []
     },
     {
@@ -730,10 +722,9 @@
       "summary": "ChewPack measures the white between letters and suggests pairs to tighten.",
       "where": ["Font › Kerning pairs… › suggestions"],
       "status": "beta",
-      "body": "Kerning suggestions compare each pair with how your hand-spaced pairs read (**nn, no, oo** for lowercase, **HH, HO, OO** for capitals). A pair whose narrowest gap is wider than its references gets a suggestion to tighten it by part of the difference. Suggestions only tighten; pairs that come too close are left to spacing.\n\nYou review the suggestions and choose which to apply.",
+      "body": "Kerning suggestions compare each pair with how your hand-spaced pairs read (**nn, no, oo** for lowercase, **HH, HO, OO** for capitals). A pair whose narrowest gap is wider than its references gets a suggestion to tighten it by part of the difference. Suggestions only tighten; pairs that come too close are left to spacing.\n\nThe suggestions button is in the bottom-right corner of the **Kerning pairs** window, next to **Close**. You review the suggestions and choose which to apply.",
       "shortcuts": [],
       "related": ["auto-spacing", "kerning-pairs-list"],
-      "verify": ["Exact location of the suggestions button within the Kerning pairs window."],
       "media": []
     },
     {
@@ -792,10 +783,10 @@
       "summary": "Name a glyph a.sc, f_i or g.ss01 and the feature is written for you.",
       "where": ["Font › Features…"],
       "status": "stable",
-      "body": "ChewPack writes features from glyph names: `.sc` suffixes give small caps, names like `f_i` give ligatures, `.ss01`–`.ss20` give stylistic sets, and so on. Code you write yourself takes precedence for the same feature. You can turn automatic features off and see the code they produce.",
+      "body": "ChewPack writes features from glyph names: `.sc` suffixes give small caps, names like `f_i` give ligatures, `.ss01`–`.ss20` give stylistic sets, `.salt` gives stylistic alternates, and so on. Code you write yourself takes precedence for the same feature. You can turn automatic features off and see the code they produce.\n\nStick to the standard suffixes. A glyph with a suffix you made up may not show up in every app: InDesign, for example, won't offer it.",
       "shortcuts": [],
       "related": ["unencoded-glyphs", "opentype-features"],
-      "verify": ["Full list of suffixes recognised (AutomaticFeatures.cs)."],
+      "verify": ["Whether sub-suffixes such as aalt_1, and dlig, are recognised (AutomaticFeatures.cs); .liga, .ss01 and .salt are confirmed (user, 2026-12-26)."],
       "media": []
     },
     {
@@ -929,10 +920,9 @@
       "summary": "One TTF with every weight between your masters, on a weight axis.",
       "where": ["File › Export font… (Ctrl+E) › VAR card", "File › Export as › Variable font (.ttf)…"],
       "status": "stable",
-      "body": "With two or more masters, export can write a **variable font**: a single .ttf that holds every weight between them on a **weight (wght) axis**. Apps and browsers pick any weight from it.\n\n- Upright and italic masters make **one file each**, e.g. `Family[wght].ttf` and `Family-Italic[wght].ttf`, linked so apps know they belong together. A kind with only one master is exported as an ordinary font.\n- The default style is the master nearest **400**.\n- Your masters and **instances** within the weight range become the file's named styles.\n- **Kerning** varies with the weight too.\n\nA glyph whose points don't match the default master's is taken, for that master, from the nearest master that does, and the export reports it: use **Match points to master** to fix it. If the masters can't make a variable font at all, the menu item says what's missing.",
+      "body": "With two or more masters, export can write a **variable font**: a single .ttf that holds every weight between them on a **weight (wght) axis**. Apps and browsers pick any weight from it.\n\n- Upright and italic masters make **one file each**, e.g. `Family[wght].ttf` and `Family-Italic[wght].ttf`, linked so apps know they belong together. A kind with only one master is exported as an ordinary font.\n- The default style is the master nearest **400**.\n- Your masters and **instances** within the weight range become the file's named styles.\n- **Kerning** varies with the weight too. Accent positions (**anchors**) don't: they come from the default master only.\n\nA glyph whose points don't match the default master's is taken, for that master, from the nearest master that does, and the export reports it: use **Match points to master** to fix it. If the masters can't make a variable font at all, the menu item says what's missing.",
       "shortcuts": ["export-font"],
       "related": ["export-font", "masters", "match-points", "instances"],
-      "verify": ["Accent positioning (anchors) comes from the default master only: mention it as a limit?"],
       "media": []
     },
     {
@@ -979,7 +969,7 @@
       "summary": "Set your own text at any size, compare it side by side, and try features on and off.",
       "where": ["View › Proofing workspace"],
       "status": "stable",
-      "body": "Type any **proof text** and see it at several **sizes**. Set the text and paper colours of each side to compare (say, dark on light against light on dark), add a **comparison text**, and switch **features** on and off by tag to check ligatures, small caps or stylistic sets. Undrawn letters show as stand-ins so the text still reads.",
+      "body": "Type any **proof text** and see it at several **sizes**. Set the text and paper colours of each side to compare (say, dark on light against light on dark), add a **comparison text**, and switch **features** on and off by tag to check ligatures, small caps or stylistic sets. Undrawn letters show as stand-ins so the text still reads.\n\nThe proofing workspace follows the glyph editor: text you type in the editor's text line shows in the proof too. You can type a different proof text, but the next change in the editor (moving a point, or editing its text) brings the proof back in line with it.",
       "shortcuts": [],
       "related": ["print-proof", "opentype-features", "undrawn-previews"],
       "media": []
@@ -1026,7 +1016,7 @@
       "category": "interface",
       "title": "Appearance",
       "summary": "Light, or a dark interface where letters stay on white paper.",
-      "where": ["File › Settings… › Appearance"],
+      "where": ["File › Settings…"],
       "status": "stable",
       "body": "Choose **Light** (white everywhere) or **Dark interface, white canvas**: menus, panels and dialogs go dark, while letters stay on white paper so they look the size and weight they print. The change applies immediately.",
       "shortcuts": [],
@@ -1043,7 +1033,7 @@
       "body": "- **Opening fonts**: **Remove redundant points when opening TrueType fonts** (on by default), and **Open fonts in a new window** (off: opening or creating a font replaces the one in the window, after asking to save).\n- **Editing**: show a reference when a glyph is empty, handle length labels, measurement arrows and their length, the **side bearing values** beside the glyph, space for the preview, open a single glyph in an existing window.\n- **Live preview**: show it under the canvas, and the **live preview text** (empty for the automatic proof; **#** stands for the glyph you're editing, as in `HH#HH OO#OO`).\n- **Nudge steps**: how far the **arrow keys** and **Shift+arrow keys** move a selection, in font units.\n- **Join distance**: how close, in screen pixels, an end must come to another before they join (12 is standard; larger suits a pen tablet).\n- **Point size**: Small, Standard, Large or Extra large points and handles; larger ones are easier to grab.\n- **Canvas background**: a grid when zoomed in and dots otherwise, grid always, dots always, or nothing.\n- **Appearance**: light or dark interface.",
       "shortcuts": [],
       "related": ["appearance", "measurements", "open-fonts", "remove-redundant-points"],
-      "verify": ["Which options sit on which Settings tab (General / Canvas / Editing / Appearance)."],
+      "verify": ["Settings has three tabs: General, Canvas, Editing (user, 2026-12-26). Still open: which options sit on which tab, and where the light/dark appearance option is."],
       "media": []
     }
   ],

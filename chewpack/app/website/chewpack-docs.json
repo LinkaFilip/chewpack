@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "appVersion": "[x.y.z]",
+  "appVersion": "1.4.3",
   "generatedFrom": "ChewPack source, branch editor-overhaul, 2026-12-26",
   "product": {
     "name": "ChewPack",
@@ -1029,7 +1029,7 @@
       "summary": "Canvas background, measurements, previews, nudge steps, point size, opening fonts and appearance.",
       "where": ["File › Settings…"],
       "status": "stable",
-      "body": "Settings has three tabs.\n\n**General**\n\n- **Appearance**: light or dark interface.\n- Show a reference when a glyph is empty.\n- **Remove redundant points when opening TrueType fonts** (on by default).\n- **Open fonts in a new window** (off: opening or creating a font replaces the one in the window, after asking to save).\n\n**Canvas**\n\n- **Canvas background**: a grid when zoomed in and dots otherwise, grid always, dots always, or nothing.\n- **Point size**: Small, Standard, Large or Extra large points and handles; larger ones are easier to grab.\n\n**Editing**\n\n- **Measurements**, measurement arrows and their length, handle length labels, and the **side bearing values** on the canvas.\n- **Live preview** under the canvas, and the **live preview text** (empty for the automatic proof; **#** stands for the glyph you're editing, as in `HH#HH OO#OO`).\n- **Nudge steps**: how far the **arrow keys** (1 to start with) and **Shift+arrow keys** (10) move a selection, in font units.\n- **Join distance**: how close, in screen pixels, an end must come to another before they join (12 is standard; larger suits a pen tablet).\n- Space for the preview, and opening a single glyph in an existing window.",
+      "body": "Settings has three tabs.\n\n**General**\n\n- **Appearance**: light or dark interface.\n- Show a reference when a glyph is empty.\n- **Remove redundant points when opening TrueType fonts** (on by default).\n- **Open fonts in a new window** (off: opening or creating a font replaces the one in the window, after asking to save).\n\n**Canvas**\n\n- **Canvas background**: a grid when zoomed in and dots otherwise, grid always, dots always, or nothing.\n- **Point size**: Small, Standard, Large or Extra large points and handles; larger ones are easier to grab.\n\n**Editing**\n\n- Measurement arrows and their length, handle length labels, and the **side bearing values** on the canvas.\n- **Live preview** under the canvas, and the **live preview text** (empty for the automatic proof; **#** stands for the glyph you're editing, as in `HH#HH OO#OO`).\n- **Nudge steps**: how far the **arrow keys** (1 to start with) and **Shift+arrow keys** (10) move a selection, in font units.\n- **Join distance**: how close, in screen pixels, an end must come to another before they join (12 is standard; larger suits a pen tablet).\n- Space for the preview, and opening a single glyph in an existing window.",
       "shortcuts": [],
       "related": ["appearance", "measurements", "open-fonts", "remove-redundant-points"],
       "media": []
